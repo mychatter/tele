@@ -3,54 +3,16 @@
     "id": 0,
     "title": "تلویزیون منوتو",
     "username": "ManotoTV",
-    "photo_url": "https://cdn4.telesco.pe/file/aQ40CfCae_b7du1USqq-7e1_vycK_FtAM5E8hER2nIrHUe8o5NVZZ6v8VGslkLx6yUR1y8E_9HyNJ0Sn1_YWTGD7TEdltxyGF4vSjfS3K8zUNrwzQWdBsN4iL4ZO56o-l42pKEfgunLl4GFVQMgtPHTPk95Joxua7tZDlq8a5RCanb5ywr8RRlPT1gFSzJvbQ45H4CuTS-Sd9CtvfDGNzU2pgXJ90bh44H0HPBwq17WV1cLZhVWiJS094N94n5j-tOd-20zrQcsK3nRz0HldMusO9biWarRzbbYmTXHIA0k-3rvs9hdCrF-u1aj9x5lDgTJul0efPwy9TGL8jyLTuw.jpg"
+    "photo_url": "https://cdn4.telesco.pe/file/EYKs6EuTbwK4lUvi4Rhil374V-xzG4Axtm-_mtXUAv683bvjFwcKxUPIJb4snmCpWtTkg462BvbWV-8F7JhNsxoPgkqVrfkdYZWubbg1TU-NnYiqIyAvrNcyybR1TJuhfhOVrZ4Iqv4tQqXdAM5CWj5pktFx7ZGx9Q9fvltiaoSHF9GB00bNK6w1FVEBtJuM5o8l-17gGFAn4Z4i3VQtdoo4MyqDRkaYLD6F4d3sLBzrLWSUQnG2o_UgKX5ZviGrP_vEMt21QqFjBcuSIRc6tQgxPxSkdRuPo50M1y2Hn4sRz3-qOpJMCDzFJzO3XKKSvQ1rTjVVRcCpr56euU6Vig.jpg"
   },
   "posts": [
-    {
-      "id": 110924,
-      "message": "دانشمندان سامانه‌ای مبتنی بر هوش مصنوعی ساخته‌اند که می‌تواند بوهای مختلف را شناسایی کند و اطلاعات آن‌ها را از طریق اینترنت به دستگاه دیگری بفرستد تا رایحه مشابه در مقصد بازتولید شود. بر اساس پژوهشی که در نشریه علمی «ساینس ادونسز» منتشر شده، این فناوری با نام «سنترونیک» از حسگرهای الکترونیکی و الگوریتم‌های یادگیری ماشینی استفاده می‌کند و در آزمایش محدود پنج رایحه، به دقت شناسایی ۱۰۰ درصد رسیده است.\u003cbr/\u003e\u003cbr/\u003eاین سامانه می‌تواند رایحه‌ها را از طریق دستگاه‌های پوشیدنی منتشر کند و در آزمایش‌های انسانی، شرکت‌کنندگان حدود ۷۳ درصد بوهای ارائه‌شده را درست تشخیص دادند. پژوهشگران معتقدند این فناوری در آینده می‌تواند برای ارزیابی اختلال‌های بویایی، آزمایش‌های پزشکی و تجربه‌های واقعیت مجازی کاربرد داشته باشد. با این حال، دستگاه هنوز در مرحله آزمایشی است و توانایی بازتولید دقیق همه بوها را ندارد.",
-      "date": "2026-12-10T16:26:59Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 7840,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "تلویزیون منوتو",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/Tj1CXFhSBVad2XxOPXlS8srVAfgka0p5frYMBc3JRZs-bvCkqCmJZzSbjzxP1QmVYIosX8aF3rKVlJYKc3WDYeDBbSPPqwpl6ScGhQ0A0M2KJXwyQE06wIuifNKm_RN3GebV5Tg89bM0q_gnpBKtLyvcP-rkWWudcrrHR3tHjV8RlsXxc-NsrhQPDbCTWnKmnvhDnbMfVx4rAc4bUj8t0cDJ9XqeoavrRzGJlIG0VC82lL1ngvQqznv-ZLb0btH2bnOVqRCOAFbHnQmzazXikdZ4l8rMQGVQNDmB7ZeUVvTSb96Lw69UR4gEYMr3QVbnxbU4pcs6dldb5MAy9AltEg.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/FaCrSWferZTftHolBEeZyiIBrUIHUFDjbFmiwzFMXb8ThdcA7VZUOUMhakc6J0C066-OK54AS8CmzJ7j6QufiLGOyXArEng7AL7tqAPSeYLwFB7Cle0UvxyDqT2IwQakpQUcR0Hy_yfPVmu-JYHt751as4KjP5Zb5iTESDET61uUxJ_g12upirLdtPmZKAsRPqYSmyypxnz4wkYF3vd7bbACZytWNi5PYgB92Utk6b_vsMDHLc0p841Xry8B3GgMLPgklt1xgdCGOMklXE9jf_e0f46Q3-_oKWCBPXXmmZTnCbPq9LQgiU3_ajowsuajFz_gfeVmrjS_0GsXiSn1Kw.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/TxL9GV6XPS_dtI659UX5_w5fCFzLS_Zg-2Wfgsk7UJ1o1F5WBdZ53etknKtKsfZ4XzDSXFF19HMtWdKwe143Z7Mwt7swesunVX_Yh6Aj_lwmTtZASyZuMohFJawAMLWUdRjmlQ_3e2qOlH7q9_ijMxhuXFUiI0uomY0WCazBcjeWulICkS09U5-2WYG_EK5Yjp3G7gyiEKMwDL1ZHZ_MQrx1h7Fk1pA1o0xMRNbMK7REsgC909Gjn-nsYbqFNdZC3itc9imG_OXOkTrapU_pXB0naA1nuELJxmY0f98ky91XurEM1eTeSwt8YKxpN_ctEMb0sjJDmVf0hDdZHG6Rig.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/HcOz5nlhtcP1eDLHhpaAfZEdeir0zWIA_004eXsoYhj7vMEOl5Mkd4gKTn1QjkbKZhtG5oqHcPC84azCUnipiWaXoai-4pcqbIBlf26xuXAkzZxh3y4xgYIAsCvNVleXZlC-a1qB_NS8IOx7UMr6m2Irn0rGumInUSWzRmbPbmRDFcazVXi7knWDyJPJBYBu2rCHzWjFQAHMtF7lLOanM759DE1FLoZd0q53esYwvIHmfIuz8jm7S8dH6Obq2KyzrIXyVcxU9f0fLrbVQ64jN5wBtYwG-copVlvCBkznp9V-KzNyzruRbYu2-8gayzY0gCVObW5fNbieNyCGygMr1Q.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/RSNxjjnuxgESRA2vpBToopQUHkxnb9V1EvJoB1KArvfSQTxMupaBv6b9kxthCaM5MV-D-8Q3bujNl9JBYCuddaWTgDtbwIguD5tI50whUDHXKiKpWEzozumdN_cFKQI6JyZufoPT0Bk0mNFPo8J81Jc49sH2UjF12meseos_fouv6bA5xu00JLWUzMzrJ8T_I6vV_WoxX8BCqKZBY5Qjozo3psljkgfu1fbLghHWbhk7fyAocMm2UzEpOhYT1xB6OgC2RSjDG9WyZ6MC8AWJh0mM9wY8PWL2s5JcJcbhW5OuDDWJPOEl_AatMFhVFXZrVWX42E1ae50Kv4lTYrIw9A.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/oNJS5cxUoYPoI_ZWSKH6OlQUPDW-Qe_71fn8QPXXL0gkKBmb3Z7agW4raxTztleerA64ZoLx5nuIus8bSZohhzyD4pEJywTj5SfbQOc_VIEvwwKgX8OUS7UHn7JXgeRVEFW56FBToUV3mMIeoxJqM7ct1uiZa0xBVDlEwcm0Xg40_Z1kTbpCZYqfQNX0IrzZrWKKHWokCBo7-_4jYplaCrS9-W23SkH21T7QAjkK9AMY6-qQqA4exVFCyuYQpUywBhRy-JogHcXnlqFc_PVlVxG7PQbmSJd2TmLZxfhgYtlg_PMTgQ85JsqTw056e8wbiiORTdMdtTjQSaVosSl96g.jpg"
-        }
-      ]
-    },
     {
       "id": 110930,
       "message": "با توقف برگزاری تافل، آیلتس و جی‌آر‌ای در ایران، متقاضیان تحصیل در خارج چه گزینه‌هایی دارند؟ ثبت‌نام تافل و جی‌آر‌ای برای ساکنان ایران حتی در مراکز خارج از کشور متوقف شده است. شرایط شرکت در آیلتس خارج از ایران نیز به برگزارکننده و مرکز آزمون بستگی دارد.\u003cbr/\u003e\u003cbr/\u003eبرخی دانشگاه‌های کانادا، از جمله واترلو و بریتیش کلمبیا، موقتا آزمون آنلاین آکسفورد «ای‌ال‌ال‌تی» را به‌عنوان مدرک زبان از متقاضیان تحصیلات تکمیلی ساکن ایران می‌پذیرند.",
       "date": "2026-12-10T17:24:45Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 7890,
+      "views": 10700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -88,7 +50,7 @@
       "date": "2026-12-10T18:51:19Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 7410,
+      "views": 12900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -126,7 +88,7 @@
       "date": "2026-12-10T21:32:22Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 3630,
+      "views": 12700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -143,6 +105,70 @@
         {
           "type": "photo",
           "url": "https://cdn4.telesco.pe/file/B1-knPmtLsjsbNHvSJlbHARyJsaMCXJfPRUGaUxVxpEev9KxW4DqO2ZUDFd-MskA-qJg0qM-pnRkkB5BnVyFm1rjrurHuxK7uXRfhwsOQKxVKpAOSkAyO5oFKOR8RyPPstfvRxgZD6zf7lh1-P1cYu9LrOM1fXexz9jcLROWTmBStn8p-8fS2wn_RYIoHtAABdu_LrQXbQWaIQAF0Mial-u3NfPNio_SxUv8KFHxa_qTnBr56IGIVllPwK_uDMkFSnjVfEZoOSadDhl0m5mEwkGrDKHm91hWRwdJObic7IN36c7CtMs3561e35XvtcZSFi9z2D5djwYFm3tGSuobqQ.jpg"
+        }
+      ]
+    },
+    {
+      "id": 110945,
+      "message": "مزدا با هوش مصنوعی شکل قطعه‌ای را تغییر داد که پشت سپر قرار دارد و هنگام تصادف با مچاله‌شدن، انرژی ضربه را جذب می‌کند. به گزارش اوپن‌ای‌آی، طرح پیشنهادی آسترا در شبیه‌سازی سبک‌تر بود و با انتقال همان حداکثر نیرو به بدنه، تقریبا دو برابر قطعه اولیه انرژی جذب کرد.",
+      "date": "2026-12-11T09:28:04Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 5410,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "تلویزیون منوتو",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/jw5kDPAGi6a1heaqGfuWJqCcDOAdfxelDWA75XK_C6r9KvbcqkUbuTUkgkhM1Kn9tosy0MWJokOX7ikrttVd8EaKQq8WbDZNo-y6XKA5OrJRQPWt_daZPePDNIA0chKaECIWE_GBBw3DILBqvuArGNh7xkilaYZ2EbTFT6E5DOHlO-OfxNiVg9B_miiS_IExQPc_XcDcZ5FajYbBrbKcYvN8Qtc5DJ_4RRAKQnTqi_stG8LDO9rTYU_nKqAOvoJa0KwH2gMxrcMvH5Uz-HgA-GKzmtsVGwqAFLo3y6KhyhaeRuAtKdMhoqEeKc5989kKLzCXSq5d1MBlFaI_7tLuNw.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/Ka7tAc-a_fwB4yMaMJDMXRx4kKhyZU0OYzfqe-J5xN5MC-z-mIQ3hoHig8wAYQZ7SrkXQfOZjZPmnlpio_SjmQSiF30oujOW8JcR5UdL0YzOvFRe03lTfzt-1gLWCrSRNmo46Fd7AdoT6QYmGWr5MSC0HrVtxmvHyj04k8U8eeGGMvVq1vFpfa-s9rRN-H62CHsG6ln6h6oBSY8w4lnTmeMx3uKBklRUX254_xyut6fnTwaUFq_wHfhlFyQ08v5-VZ15cd--hkr899yPoYpMMEMAtd0qGIpuMlnz6PZCbmKPi7sCWjhlf1O4P-FyXavgjsv_-evv_01UG1IGsf-b6A.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/GiZjWrfqKjaqH5V_85izmsHYPEVtQUsY-T1R_N94lBikGYYzPFvOvKc2cJfdRuLWL7wXoHOJZ075kJG0rWTXTd1G59TcoM451iHQyq9u0gUSGXo0aqPAPM0lFPYIN6bR6o10FNol5hbnKk7_kjrzaWRzP0EmUqir8TLyZGuy-BI68JmTJEgEkzWaqQipfLB3iiZacMCQXdSTmEkWHdQkTsJr5LZnqG3xStz7y3abIaYk_XyVqVExfvvAqSN9QH3-_kqXbmQCHSnGQ0NMj3vnOoKYvqJa7GaM9FMvINqkqzVKXXhFVnetHoMFfRG3APEwBepQLy98PvnDoJzp18cQHQ.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/cHO_rJ7w9tTUf010zwGxYimDVIBf1EmDXvEuE2gAKcd0NVxX-oR1B2iDCw_YhKXtBCCHLkIx9lJkF0SWL91ITYn8KqoV0THm0LaZnBwkrOuGD5eIvBj-co90SU1UHHpRbiB9EN2K5E0rinWB_5-uhCwBOb_9lIBFLndbuYsdQyJOmuVMDCA-ZQZydc1WDZk_FAQ76eUH-JW09y6Mu0b0BFPpwAMAAauQh5JFyA23bt8rKmANQ_0J1OiqSS5rfXm1uy7jkCAwxqNw2_hQOVgvKE456qgdPA3KQcpO9xzn24G5l3B9O2V9mwOk9gL1LGILknO9Tb2vQGIjYgBmq1V8HQ.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/bc35JXBhMfLCVRKBLYPmhhBjhIfTwNlIlmeUe39sEv8r57joG8sxmyOuYowfwUpOU6R8xSr3433xgYv5nx7wk8WYYEIhSStJhJ5oeeXm2j_Rnb06h2fJQsiGX2CV1uueocGHD7KThbID2dx6JLI4mp09zDo0xs_ze-1Or8vB4ck5gCBmt9iShuIixfaf8y-PdJIJ86qpxtGdlV2cx2zkfi46RPfqi6c_0-3opRPLd26VK_1Mt_uvi74-3QunJWoF1ScmMYxQ162jAXGASg4V2cFAO_wYVnaVGFbH0mOPTaVadNr1-7rNafJdAQEJDRghjrfIjbF8CSlvAi9eq8IErA"
+        }
+      ]
+    },
+    {
+      "id": 110950,
+      "message": "ائتلاف گادی آیزنکوت هدف اعلام‌شده بنیامین نتانیاهو برای تغییر رژیم در ایران را کنار گذاشته است. به گزارش اکسیوس، توافق ائتلاف دو هدف را تعیین می‌کند: جلوگیری از دستیابی ایران به توان ساخت سلاح هسته‌ای و از میان برداشتن تهدیدهای راهبردی جمهوری اسلامی و گروه‌های نیابتی‌اش.\u003cbr/\u003e\u003cbr/\u003eدولت آیزنکوت همچنین متعهد شده است در برابر تهدیدهای موجود و نوظهور جمهوری اسلامی و گروه‌های نیابتی‌اش فعالانه اقدام کند. اکسیوس این رویکرد را به موضع دولت دونالد ترامپ نزدیک‌تر می‌داند.",
+      "date": "2026-12-11T11:03:45Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 3140,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "تلویزیون منوتو",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/RWjEz5LyiGjjeQ9rkYc-D8727M0SEnwaqUDsYY9rAsRyTMYR6hPgXaakcKobDNIqiD-IJTILWt8pgdQB_x4_zVwgoVVFywKzVjB9LUkYM5Rz37SO2ujs4RkgVDUWN22Zw15Ggqrhx2FflfmhcSEz706YJCxaF7eG8DXGOpFocJFWgltUkFXDXMjtZanSa4_Pgz1A58W8_0OAbVY7gkj1rXQhkcJHwgCqPCaOqH_5U5TEmCNLyNDpmrEv_miY2zeHEjYxVH-SY4iQRl61KmLnMnqIFV6kNcl6rPZFnvOVdlXqZmuD0n9ulo2L0clpp3KRYhBsh0e3zYZrmmC1DigN3Q.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/vj_pLVqJ5tvRRHnDi5NUU8LPVF72LP8h6iWMO4HkQZX_Rva4dv9oZ6TaC9Fm-Z3Z7DKglSdCaZi4JKqJ7mqsyTvrup1-0oVKrnG9wZYSbJdVHcbjisq4RinlY5iy0xnUgoAhsu0Lj3OTc2YHKrb9492vioShSyYwFQMcHtUjrwLYit5xjNMt30eAMQEKtwetjNxQjJlPQlu4cO3_zsf8EPcAXjiOzfInIGdccQZf_3oIc5UpJJLWykPjsHuBga_NDujF0tohtglniuJupidiayJcAylmaOM4pRVXqO-WoLveuCGZolT4bTzyHTnvTBH-EHXQ1YpVb6nFRThhiCsPtA.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/VyNu0_b5SGVlBffVzKOpj3odef9SrX_qW2Iv0hAJELI060F5FLfHEEzmFGabMMdvzi_IYsoOWkM9-2QO9rG5gon4-nVqcwOxjyW4z1dId7Ullt7lphrpCwSUnJn7mUo0KW7DkquuS7287trZQTrvw_Mw_zcr9KWSYphJHtqnFXzNklvwdznru2d_fNg5PBPYX0L6iaL7BqBDuxV21noXdUVf4vCVLEo-88YA3TI6rI6I49S8J_IC-THyu5neW_Z7vnD4jY__wUXrza8nAM3QBHCu9OQrQOcshjrn6ASOgwyP0titA10hgC2mdKAiWNxn5W5AvAvsu5dkTtkbdN_V9A.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/QfrRJ0CD80aQOukazwYx2-tMX1KOOll6-2GQZpfjRerveLhdNr1QDN8Fh0LSUKzhbJrJXVI3-cSuc6WpnQiCiGgGRhtuYD4SV2QcITrWfTI1BmOgUG46oaB-f6BytjKo1buvwM9BjS3q8VQOksK8bMWxTbzddi89D5J7GEZ0SkMlNq0G362IITFRAAUCaxOYjp8shDLAI354hAAedDSaBXrEGbi3pLFD4LUDQl8K85tpwPFgnboZNn5fk5rz5FfNpsmdehN6PpsPBHQLpsXJzLrmDhIjLXhDKZGEp6NvoqkgjkYy-qfwC37xZCF6bOTj8-xXtfKQXXMXz_q22ENodA.jpg"
         }
       ]
     }
