@@ -3,27 +3,9 @@
     "id": 0,
     "title": "NetBlocks",
     "username": "netblocks",
-    "photo_url": "https://cdn4.telesco.pe/file/sqSf7IhxIdAyvJ6QMEDqU70KgKfTG51oF3BWvdSotxF5Cxd5wNXcc8HulHLr3EQuBQU-23w9_O2sfggfngyRiNIlPwXIJ6CUqrcCmNoIJZnzvGn_dPi-p9aaA8YZrWd_13KV6rQf4Tp9Otxxvp9OVR4HwD-SDqipmYOFDPooh37LISdGqIQN-LgvPSJHMK8QYUN1PWeYC0YjtD0AU0mGwdOt0FTkNaGh1PvDQWHlVv4lWQv4Ep5iUfQGqlyi3Z4PEJ8t-av6sDWqL_ggJ4oB0lNb7rF6SLqTnCoo2IzUNhKpNVLS-dKdSyzZ-UFeao0E2vIbjjPE3qFzZ8lg489Q0g.jpg"
+    "photo_url": "https://cdn4.telesco.pe/file/Bp7e4gck2t2wcaAoiUGejI7FrUZuv_x8QQGBZI-tjBR9MbRs8YiY-_H9ymsMsGae_Y3BMiRBNvBJotACBHL6-jFU-wpBytvSSOu1sfkJwtw64SkLJoShiYf2Q-q-oUpCwF2phqCjYVsA6TRrKrCprLeZAmTiHvzQknzKWMAYlsUakdrMqAloVsdCJAZdScurndYCo7MWoFAoqMocdRJE-nabEAv2EyHorTJnHhzeWWPECMooLCUgk-lmT30tvmiZ-PGLcV1K9FdBSyAr7GfY-mh65Gtwddn0BJgav0SWWQ8lp5WLSWyuI_jwZDfNQvcmga4X9uHifPCgI7EIyYJk5Q.jpg"
   },
   "posts": [
-    {
-      "id": 1573,
-      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29AA0.png\u0026#39;)\"\u003e\u003cb\u003e⚠️\u003c/b\u003e\u003c/i\u003e Confirmed: Russian social media network VK (VKontakte) is currently experiencing a major disruption, with metrics showing connectivity at 56% of ordinary levels. The incident comes amid reports of a Ukrainian drone attack in the vicinity of its St. Petersburg data center",
-      "date": "2026-10-18T01:48:28Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 25400,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "NetBlocks",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/BU0RHEdy5oZHosrnbuqOfPBtPkYWJHbFL1aMo30Oz1DnLt8QH1uQLdWgRekb5yoAJ1H8jTkmJFrZh0DwSwLZjmEL_lr5HlKtJSOHWNr-lpPRp1c_tFZ3S3kmMpmYBkYd5PAlzF9Pg0HBrgqgm7Pvx2D6SO2u9RvLIiU-x32aLdAJNbgfHP0flLx4NR-habiI-hNR5LKpVDIECSdW9UFwEj_eKUvLvHGA2HVGxtYaCEnXgTSPpE9xLQpZR7-GNEsIvGlrUcs_KnhZz9CtxvNWD_FGUF2V1s8GngaPqYqSk7jrZBwNtQmwSlbFSxusvalmAoAcNq7sb9jOIapxYaVOvA.jpg"
-        }
-      ]
-    },
     {
       "id": 1574,
       "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29AA0.png\u0026#39;)\"\u003e\u003cb\u003e⚠️\u003c/b\u003e\u003c/i\u003e Confirmed: Network data show a significant decline in internet connectivity in Donetsk Oblast, Russian-occupied \u003ca href=\"?q=%23Ukraine\"\u003e#Ukraine\u003c/a\u003e, amid renewed Ukrainian drone attacks on energy infrastructure; observed connectivity is now down to 39% of ordinary levels",
@@ -38,7 +20,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/rQI7abrKEhBIxKSKTCkKI3jRiF_9OWVo_DT61snoJ9NgpHXWkHD5tDeqmOCjV-ZFvWNUFy36QruX2uM1aEHrmDsnbjXV1u790ekTdeiHA92_AOzX5RU99mB1CA3mIrc32518u8cGEgWJ6NjwufiLPAesO-ed-iFEzGQUTciyDmqCe4uV5msTzBlTPGJUJ8BqC2UkMgQ3AutdOUPwhcTbEisw7L1x8fvgytxJd1Ih3cDBXODy8cVmlVN8N4WA2JebgA90kP6ePYhh7tuIRGJX9ZyN0DK6_wXhlpn8VgWho3jWEfth3hCrRasEL-B8S3l5Sy87i0Refnzg4MmsxEGtug.jpg"
+          "url": "https://cdn4.telesco.pe/file/axnU0enQX2EEZb4KcK6tp86FiQt7PNqn6JS_an9n-tZM1fHMXpE5n2DuIZyJXVA_x46soxIlwvSFzfyc--dq0DXD2_ZSjsX_RQlCVLaiNGj3ZzXK_5UsVtDDpe1KsXi4ucqUMcJN1LI3JcajKeefQYZHDcpYu0qy3stMtWvIdAJ7IxzHC3xUVHabPSzsqcZ3gVPscK3aLyXqxdzpBcpPPqF_J3iJpZ-9zP67cQq_CLjUj7PGgf_gIMT7YirKLq4eXBYsKZs4jEcVrhQoxdZJI8n3AZ7M6OEKupEH0y6rY863V7OXuqbGt3_A32IEeKfgb8GSfTnVOB-MkONgSBo19g.jpg"
         }
       ]
     },
@@ -48,7 +30,7 @@
       "date": "2026-10-21T18:06:32Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 35400,
+      "views": 35500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -92,7 +74,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/ox8OmY9hHzFATurrfmM9Q9kI299bmqcoJiGZ16_AyxLhzHsB5LuVaj-JdrcDiHhARPtss6QFC8V8c7CNZ8hYIWOCjn5ScFWKjURzl2zg7Ob2WdnVk8Xt1zgzi-36tN1SyRbl9nnkZrLGJonRYu5-fwU3Nr2rIsIYW2BeD8wTi-X_WzqkyQ5Z5I_YVwnILPU6hNRI74yahawAUVs4I_1yJhlcnnFsfZlz-EwMIQ83Y4TjVvTNqnR-i2_zJnfInbboqREqbw9tEKNwZd3XIp22eYbPcwPmIjdQx5_f4xCklMsSKr495hj_Rhu5rFqquPlRyTxnSzbC7qM3bgGe5IgGow.jpg"
+          "url": "https://cdn4.telesco.pe/file/tCMTU8kAY-nnHXZbTfYyGaxSNYXNf7_rYD6-0WJvedg2KpcdBaUkPsQ6SYk1h9_EVIb8kcuRi9Ix251LF5745-YAQ7U1Hfo2KXsfaJhGfy1jezwxFM_d6_Qh4vtYXCuDOqkfy6HuOg9doWg8o0etu-fgb-6Cvitniv_Cp-k08cw9c2I2SemLq8B8yjQA72OQUUqU3TdwEKJ00VJCgNgYh3t7tr0XnnYRzSTkUK-IOM2qEavTFTyjjJFGfB_6t11bPIRGuZ9uN25wpE9NnqsdkyWrrd8l-z3VO5RzGdmQm8IFROgXiCpAS2mvefOacqMF3Cmt0uKmQMvOkKqj1T4bVQ.jpg"
         }
       ]
     },
@@ -102,7 +84,7 @@
       "date": "2026-10-24T14:55:57Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 29200,
+      "views": 29300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -110,7 +92,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/DhVyXnuirc9OmR7kztYurDMD3COIPQr5bVLAqlyAlAHoKjg5Nk0bHxgiThBxgYrXVWIfWMmDSmJmrQbSIiK2KzKJgT3MY0osooIXK0qtR_3-0O-bKI6yLoFMv2TLUESf8l_1CtCki0YJwm5v0ivpLZcmQxjQ77ee8QJPv1ACS2uC6_0u1JU2V-NAW08t5aCA0KAFT4dawuolrWCUQZnzRUlZIFBilo_YBq5ACLOVKzCmsLPKElehEm5QNdi89GESyI_q0639hDVEy_Y7QtKh4exj3DTm6nZiX4suammDX49_YMuwSHTWeJa82nXUd1jr2DK7h1Ov6fd-A9vSUQ_yqw.jpg"
+          "url": "https://cdn4.telesco.pe/file/KzdZ4dtJM-3gamskJRBVaIo03ZY4EQDxWHnPWqXUe3-ua0SZJbX_P5mU06lV6vTxb-gbqcObt0OWiAJiSRCkTyGNbuvbSbDibpa54c9RjBAZvIH_ZxGYiSKSrUedvqq_S24KTzO8eSLUbfx9r_K_YG49OVi6GZBu0gMODS4T9Io-Mx6BhkAmpcfKgvwSZRGGRcA6uwZvyMwIzWtktTB4RNLzkBKdfSx0s0lePqbwSjJUz1OWO4mQb7c0jl51G7ulJIV7WyHKq92L4PP8kek8Qqil7YWJL3k-ov5_cZYVylUlqxZb4ajXYuAkqUd9m4z2BBE8rELCdloYniuQL7G_QQ.jpg"
         }
       ]
     },
@@ -120,7 +102,7 @@
       "date": "2026-11-02T12:15:17Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19200,
+      "views": 19400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -138,7 +120,7 @@
       "date": "2026-11-02T23:33:14Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 28600,
+      "views": 29200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -156,7 +138,7 @@
       "date": "2026-11-03T14:51:50Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19700,
+      "views": 20500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -164,7 +146,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/fLLx1kBxzUkBGECBGr5g56LNrM782gsXrX2P9nMuJdTeW8l9wA_271Dvk5wRZjbn4d6zALNlkV6UY1ida7tpTtJFUi4OrsLY-XRyX0QOctRhy_itz2jR5U8ZOp9dblwJGM2LSK4qK1qUCuPPzYBYz08GZ_fmvGCNudRFhiS7HjrsFPvGGydDmq02oTpuR2_JnZ8AME6zHoQqMzjQEqq_AMUz_lGkTwhzpxy7oJLJP_MP63h9s3sXIuO8ohBcOkQ9WRvnecppqyP8oE66pipOf3SfMxfXCh7cu8VjEuTQWDFtaGDEiS7d0SS6nElRe8sSHLWayDZLoqNt96Jqx8xtdg.jpg"
+          "url": "https://cdn4.telesco.pe/file/orHDG6Fp2WgARJsu2o2xcqHJWZktvKVt7ktHbir-qDnTFwmNk_d6CaHIiKJD_5R4tKGc7Q_nJxsImQ16dyv3t4k8jb5Fq_IWHVJP1_1LzqB7_BS8wVdO-KFb2--oVLswKs9wnh19eZv6-04hlR_t3k6Xu7QhhFJnHYyX_QbfQzuT-nbGgGW6ZMjvibneRS_ZSMLUIHrOPmyP-WsBh7ApbVZtbsmiqkDc73kMj5MvMp4GlXX-TRsuFAS1GKfKFG-lXLVb2wla8pjCLyVlYXgi41J2i8gCPrKm3ev8666m2_YPwhH1DhAY_7eMrmXbBpDI48xYq58D7jXShFEjLjJkZQ.jpg"
         }
       ]
     },
@@ -174,7 +156,7 @@
       "date": "2026-11-03T15:19:44Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24600,
+      "views": 24700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -182,7 +164,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/o6piJA6Qxq32QMs8Hc_fXhr-1EI458H7YKqQByB_qwYVG6X-jYBAw_wU4ltmVypDv2IpFsdpbWQE-OpBED-Be6H3NZ0r8mnraYHVLf7N_0Y3BPcr-qYL2AWyw5s0Dy_90wwBUlISs1WHjlMMhghChL8CPSeje6mVhePsVQ4fnsvHBVho1T52fO-ob-DNfZvUHbmjkHermynG4YoZS4ZHllyUiTe1WRj1WPseC-VaSPJndKs84rYehAICgRnWMXYJ9jQXJ7Hrg6DTYhc3nPgMCCdgtA7XZoroGC7j5cLF_grqmk_dMkzDozd3Sjqgs4eUOl8gJbXsjMLflZzneTGv4Q.jpg"
+          "url": "https://cdn4.telesco.pe/file/Ecp7o-Ptv971qzsOQ3GhlOm9REHxoOIYWYDj1SImFVdoRytWSoS5_M79flXHwgt8R-UJeqFr_OgFQB4kwIE-iVh2njQU8Vz52ewjbk1StgoFvHUJ3CCxNaKJ4YCQKUYiffzWgl4dup3Zj9MDq9fZQgFSsM2fs4FMoHpXoJuGR7JPINBnq_2sf3ZiZu2hgd3rA-C7aDe9b5M46dUpF8OlRyEbGpngC1yXdB6lb7GEaikxGuKgAo1-wRqmVkN0nMv1MHlLsluLg4n7tJboulY5q_i6bArP2mNwAPOS7I4X6VV7cEP8e1dq_oTHRhNw7TydCuH3VeOR5OEeYTIDBuXfrg.jpg"
         }
       ]
     },
@@ -192,7 +174,7 @@
       "date": "2026-11-11T21:41:59Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19100,
+      "views": 19200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -200,7 +182,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/MU0bAqtLzjpdH0DQL1Av6QzvwebXfC6AUCEFuE0ZUcu2BmackNKwmZl86KTYlurdJrFOIHZTjWFULU_-55m5sguf9aHbvDoGSxGIialWIUnWkuH-jBafKDOs1mb6aOCjN15wGktnOV6UOnFgfToPFbUV6lxHOJY9WEByxMLjRzY9--vxHGyDabIgsqa7ZDcRNUl-DwUmSAa3TjHzV5B2-g0QMwf-3dVaa0qyYbqNNzRUk83Tp43vT--YCcL4BxI8fBjgdWEVXqq1sQAory5Y9kZRxsBcT1sReJ7mQSOtkiiBoO8Ub6pF3_IR7ts9-IPWRNRY190plDh8t9NaOLCE0A.jpg"
+          "url": "https://cdn4.telesco.pe/file/rjz9inihdnaL3nO5akYURZSfhkeuAvpbCNUzrMfCPVVDH0-Cj3NfqOkLEG7tH-oZpNaiIc4mvIRPYtS80WTDSeiD1TszVQip53GoXgYDDzKeGuIXRLAS4FNIOWZmDZa_H5UaIP7H7f6oGII8yW2uBfud2r2XXBS6t-1jN59f2dvBeJ1QZRCqaitSUvQuZSzh-XyPLQ2yesJ54OFn2Mwcvg9wxeV_xGcriG_wxt0xDdcERlZEB4WjyrGx3u_cGdNy-jXtpmw2iGLd2fSM4ANwKpOOq7d_guTxhI7LXACBKDYjryY5BNkPlY4A9nxiZf0-eKUenYroZMbkFb7YCCk9CQ.jpg"
         }
       ]
     },
@@ -210,7 +192,7 @@
       "date": "2026-11-16T17:26:01Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15700,
+      "views": 15800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -218,7 +200,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/tlcG7OtvPmV_2uDRwGNDprqmaFjwR-vKJvdYBXD0HMtDUF9e5zJ4iuMl8KnMX3yEB7mdT2l0fEOWe4exW0lsaz1H0vn8V9RpwopoLRYlYRwcIxlzq4F3-bii3pPiPteOn6g_j_eNEDzayl5gb6XYr5A9dhf6cGd1ZDbekO0IUBsUVCQLRUwjtOqmKHwH5-_csFGInHyHUC6tz1Bfo2MS8G_1YeAhXvWgiXbwahs-QwOaUwMbWLqS3yID9skg_cj5t2UnHeDbDUX8URd_bvCTUB73HlPP-hSscdL9zK2_S_xNPB7BcoUgAMeYcT7qcP1hkQk40UhclPFdrl8-rcJ8DQ.jpg"
+          "url": "https://cdn4.telesco.pe/file/J1OqB2Xql40QZprVn5sBQKvlYn8BuZVFvkLWGtk0aY6PpkajijiPjkI0eQQgLYVxJHhaUyw5ovXUUX3tbgaVNC28zbLJcjsVVKg4v9z2CjW6ZcdSKgc9VgD_NqmsrZZtvtMpkQSOwUu_F60EXmkFJpVN-qMeTahjoMFEi_M7110j_yAWj3hbKTSfmF2MZJEImvZBEPtXxRGE8BvaCK7v_SI2rvHTNFXJKwVULOts8dF3emAy0b9RbsXcS5wZa5OoFSxSG-YkP3vZJNkq8rEg_7w4vdeWKIUoeNEB9BGQDv8U1n60nOp9H_iYmhrTw_YD7xJRZl06aXncgy0Qem2rZg.jpg"
         }
       ]
     },
@@ -228,7 +210,7 @@
       "date": "2026-11-17T18:27:48Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17600,
+      "views": 17800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -236,7 +218,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/SASHaWUCwHilQoD61C0By-PBd575S7nT6IjMuzIfUUV5ApT5i7iPY3RFP1PsPif_DUx3b7i7GF21O92EL5O1AsuEwkJfkW1KyCfEzT3cypfw5HW29keCfIjsQ6wBFKt9i5DhKI8vvYoYgKbtAy4Jj20Qzpg_NwgQhCi0vPCHTGAfdlcXgsNz4toKAvjUNUg7jzrPq7v1WeaVNNCPDnqKe8fwTXTk73Ug32n1oWnvT8uPIrC_b1J4h9PFAhducCK2rNzgfM-7GaXJJpPVvpnC0jxCIWy3aF254XhcMvgnRV2osmcsqYZGO-LWvY2gGCnRimpENkIxPxjuOa1EhvXNJA.jpg"
+          "url": "https://cdn4.telesco.pe/file/VZMrXyZf8nNwJHBZ0hJvlNuTexy1ZWs9sZC_NOw9lVRm56Ob1xzW1iu1rn7rNg0XSzsI7ADxb7a6tUP8ldvf-wv5QII7eb4fjinpuTH0Tx3sK4wy9_9KELK3qwlxtWD6ZoUwTXuu-GIcsHtWFjzPLy_2xwotkyRFVHiPa7js6V6Aw_l2x6TC3hmOXcNuLLYxy3G3F_pgaNkrQ_thEcaHtGJrSUpMGc9drUiMge2vCaoAGNOjtIyTnWv1XD22CMVjJWI_DGUoGXwW2cle_xGFiaTy6q4mSh2BXq-UzkzIy2NuyfG8GLY-_lXtk5UHM3o0EYuCVeLO1YcPtI5NvKCgtA.jpg"
         }
       ]
     },
@@ -246,7 +228,7 @@
       "date": "2026-11-18T17:14:39Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 16300,
+      "views": 16800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -254,7 +236,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/VHjXpdvfz3LNFzsNf_7qA0bIapehJ--MtNUq19UHDd_Sno7nUGYEFIgdLGsxhCAj7cOcWqJXZbYY30dhveNZwVmcEs2i8sruLxBomncFJLbONur7DDKzR_zwDtO-GgtJEVErz4F451r9R4m7blS_4HqPCuSozvUUpxA7vMFXDZm4SD887ZSAunB9Rdjytn8xeOQgd3Dv9W_JX0Ro_hGzAjBRhHVPb68v5UZM7R4fe0m6uino0feqMo_kJE9hFKdpXlHmvFq4wtjEsBybwse6_0ORBBrc7EK217MdZ6nri4kBrbFyS1qTJmqhhUQ16TjPVkCQ5NhTj7gQ5nem353yxA.jpg"
+          "url": "https://cdn4.telesco.pe/file/gcvIq9nUsMefVRciqQ4CXyJYbPbzCCJkxQ35kBeFSZ4HYSq5TIYy6LjyxXuFWbVe0Yey_1njD6MIE0YdRLfJIQrb4YW4Fj3c9knmFizzH7CiHBU4m3LKacyIG85bzx-b8Sy6JLdRELhzzuorWBPSHUw8W8-aZbAv9wJ3G21Ni49nTSsfzkW_BXNQcY9PrUxwsNPGIc2T8BhaYUyMElvhp-tbekXG279f5WRvJCXyKNZ79ebh8Hqxey7mLFBUFnNuwA4AuCLbIzQgLZjSE7dZK7bxyTK1_YW9ePtKgkRzONH_r6zy6JiCpx9ZjpX51_pi3mlcRsmb0cM8EB1-lFzHsg.jpg"
         }
       ]
     },
@@ -264,7 +246,7 @@
       "date": "2026-11-20T11:37:43Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 16700,
+      "views": 16900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -282,7 +264,7 @@
       "date": "2026-11-21T18:16:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19300,
+      "views": 19600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -300,7 +282,7 @@
       "date": "2026-11-23T18:32:25Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 18200,
+      "views": 18900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -308,7 +290,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/kq72K_IV3C6je_rEsnfgQpc6kBsY6WFqjd1V6UwfNwCNGfCCbNcNOkA0cvPi5_iiDAffB3J_rSylBBZVZBKnE5-s7kTv0A5GHUP2kraVAx311NJD3Gngsx_4ONmJjEHdhaVZ6xDGHpnotE_K5S_h7Geo-uWQmwSxpdgcrK_NDKoBwjaouQ2vrbztKdaur7hBaMVFZ7kvXJmt0GT9UV8TWVWPIE6oY62isI0MtpDhyKBKcFWTdMuBqGgFOEDjH5XH2Vme9ygszQCA4Fc7HPcgDOFpNqIYiR5KoYBhRn7rYuP915Okxxtk7smbsGoCoVfy700WDd7Sdv9lGdcLs2t1aA.jpg"
+          "url": "https://cdn4.telesco.pe/file/VylHvJXToB2OQnHjAAO0L3C5NQqSIlXbBsE7GjCdPENJFY9_Sju96XRUg6YKL6EECa2bnXJyq46GlZLGFwasyP-gErkV5vxVN2pl2AY6sl2vAzLuoY4t4nzWk4gjNP66AfQq91-_lzg7yakw-MnXJPgizXtESL-hbhnxpYYpjyFW-M8lJfBFZ_TseXzelODlvQdABWzESDdDj8CuGPhG5QOJaBuoXGA6sSiivAIU3-Ays8FNzTruvmhhhYZJELk--qoUJhhwTCL3geOfOXltiNGdOl127pCJRQrUwiqO7f1_jjg1nP3dXpG1IKDk_NQR0j5SaHCIBfwFS6KpWgErWA.jpg"
         }
       ]
     },
@@ -318,7 +300,7 @@
       "date": "2026-12-09T12:43:16Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 13100,
+      "views": 14400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -326,7 +308,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/mPEsnJwgMtKcxkBXqtILdF2vgKnkEpqIP-UTDbCUIZbINM1o8-8IaWJ7hrgeuFt0R6cRLPRXPz8yZSuFztvIqDSRVg7mvPM0XZfr-TyrQ-QE5fDT4ODmS7RyuXMJFU35OfcNPO6o1VZCBSqU0KJBB1e2K35dXFaBkKkhptRnbcDJAs0_lh_BpHzwWjWIagQlGGm9y8-ewJ5btgA5BPp6FB7yO1Htbyfw3boaUlug2mHFdcTrlgFExq5Qb0Y89xat3xYuqpqF16tE2oTUVs9EhXR_3TFDa51q9_8Sb0802m0wrfq0AOged2KN58VKLhzkHrvD3kXftB10u0yz7iqCrA.jpg"
+          "url": "https://cdn4.telesco.pe/file/csxyZus0TG9cFKg4oaMMn8XFf6UbZdybBapjBZ6XNK4JNAuH11HJaNRsE1fIuqxOtVxaxY5PW4txNmM5Yq3ZWpNicb3E4F_XXEpn-v7uPOzJFzFOWvn7RvwDNdUXXta90eNj6Nd4b2fu9aGQu9ueDWytJeu83k8nxmB79Dk9zqbVflbn-dCiFy2hYNHkNwwyITu9yWYzYdc7awOJYB0VPB1zyE2v5f68I1cPewjhYQaBwSyMoqa3bBKiFOhow1Ead89buOBG2m0xSqx9BnewgAZJzfa7F-FiPnmZErIDtYRILo6XiwJmlzJrt_nD_WTYNzQkb3mhEtHPQvySXH6rqA.jpg"
         }
       ]
     },
@@ -336,7 +318,7 @@
       "date": "2026-12-12T22:54:53Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 9410,
+      "views": 11000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -354,7 +336,7 @@
       "date": "2026-12-15T21:39:57Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 6230,
+      "views": 8590,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -363,6 +345,24 @@
         {
           "type": "photo",
           "url": "https://cdn4.telesco.pe/file/BlYvTC-aGXiWul5V3xyVEqx9QMPqvm7hZN6NspvWsuuoCjnsUW99x7opXAOvPA--zavQzO1x9e3EuACUz1qBBNhdTaIeNvPrfdm_0rvJmC2MK7jhcqspz-1YHUSZxsy7mmIhPOUiGX2yeS_jmriV7yrBuaQgUQTBNdItQQD7sxmUuYTAobbj8O-tSn8iCA4aDrGN0GvXoboPuJ4okIIJHJ0bY5Mq3BU9aAF0aSNzdmg2bBlgmYBuVbXt19QkGCZPrY0VdhfI6cLCo3_K62CTwrNIxpylEaoV0if25ccnjZAP98-aKMt6kd1NFsAWU3387J_sJNuh32uVuZ2IpjyveA.jpg"
+        }
+      ]
+    },
+    {
+      "id": 1593,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E29AA0.png\u0026#39;)\"\u003e\u003cb\u003e⚠️\u003c/b\u003e\u003c/i\u003e Confirmed: Metrics show a decline in internet connectivity across western Washington state including Seattle, amid widespread power outages as a winter storm brings strong winds, leaving hundreds of thousands of subscribers cut off just days before Christmas \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9389.png\u0026#39;)\"\u003e\u003cb\u003e📉\u003c/b\u003e\u003c/i\u003e \u003ca href=\"?q=%23wawx\"\u003e#wawx\u003c/a\u003e",
+      "date": "2026-12-21T16:28:14Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 2690,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "NetBlocks",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/tm5vtRhguyC-ACne67cmEexhJUNzKaq1b8rGflPvyrZ8LNgsFP0n4btil1Lt_wrGMja-xu9nUcLLd7GofUpY36UzlhvrL1YJ4ZtBEG2_qoFgu38acQ3yuI-TwwkgCIGzou77EFZzls8v6XXEQMh9_xeznEev1qJyO_AdkxBYDstuYCZsb8aEl3UHev_v0aVlgW87S5ddGnuv6GNbgVDgnUqJIBlM5G2eTqTzmGHb47m_HRuNsEYbqNG1t9PILKxAvELDx7y-JCk735tn3AWQ30G5E1SfN_PWKrg6bdzh4_p3866ndvCo8g1lzq3H8lrYGw_R8o39EoSvbOuxzPXqOQ.jpg"
         }
       ]
     }
