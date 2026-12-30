@@ -3,130 +3,16 @@
     "id": 0,
     "title": "DEJ",
     "username": "DEJradio",
-    "photo_url": "https://cdn4.telesco.pe/file/qoeEdZVL9SSm9Zlne7Xgha8p2HNLnAYG0_uwyf8098r8-NO_JsygJIk03Sez5pOh3wwD5A4Ew7K-ho3WU82auGDJncO0yLNbpXyIeqnjvyGZkWtHgLR4YZjSy3Cw7i8cKWIYultGmOgxjQfpDvo9uSDPsQsq_N52T1lbh4g3k2qDXVyBDZkumyCTQ0wqPxtcKJ-qpyY5YfMo_7ZtDFhFw7MpomKRh8aDm3l_BrOgEbz5NjUk0o0qvWyPmM6C0pK7Ad2TFUbZeWsbiCc53XxviZwMeYOnLE9jdODtFKt_qe5XyaJVSg3VL6nRWr2v38AWBOaQCKJT9Fz-LrAAbAl3GA.jpg"
+    "photo_url": "https://cdn4.telesco.pe/file/SvjtOt7z0MGfnVzjjVaTLstaWuqqZyHpyKE3sgDvwc6H2d9m66Yd0rzMdqczLT6UZLeJwNrcut9VWLrA4Lvq87teff9KBjU3BpBAxLiatPEAsy_VWVAKVqu1G-ZmXlB70Sh5O-Ds14u2lTagHfFxfWGJMHxqR6L56ShPD775wem3jQLcpFB-l9qpLxorfdqpXoo-yXe0OPDgtsE9DZRrGJuiZkwHeBgsst6eUfnCiS0ImSJnx1QHoKEo170_SMmeiaVGQPcPQqrFnomWzXhV6DwUKgEm84kXFfSkWZLwobdmgWs4yypvYjZFw9dFNWf86_srYTyRdF49lS-f7CWWrw.jpg"
   },
   "posts": [
-    {
-      "id": 10221,
-      "message": "\u003ctg-emoji emoji-id=\"5828025979334823630\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8EA5.png\u0026#39;)\"\u003e\u003cb\u003e🎥\u003c/b\u003e\u003c/i\u003e صف طولانی گازوئیل در کمربندی شیراز.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2\"\u003e#شیراز\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
-      "date": "2026-12-28T17:51:45Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2220,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "DEJ",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/PwEYDwhBM2u3QRmfR4u83MY9AMgSr7c4HH6zVdOvF444Ck8Jof8VHMLOwd1SY8oupA_oqtO9aXRh4n6VPcPTRSuEMuIFflICVyiUKlXqk9pIFdNQJJMkz3cEG4pVij_dqT1zd9V7ZV4gYRuODTgZXD4T1WHR-QZbmatINi5zE5n1RTP5KmkUEHgnQDC00JmLgIu0axa95XcFxdrNt5cQMuxVw1FMVDkJIsHC-SgncU3eUKaIhg6wHw5Pj7IysVvidX-03dbVsfkPaaH3PqvOdAxupAnWrwG9h4woVgHIT2lYOyJzRhZUWAiCrn_nud-lgjkinup1ntkTF_LsURdkNw",
-          "width": 720
-        }
-      ]
-    },
-    {
-      "id": 10222,
-      "message": "\u003ctg-emoji emoji-id=\"5828025979334823630\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8EA4.png\u0026#39;)\"\u003e\u003cb\u003e🎤\u003c/b\u003e\u003c/i\u003e بن‌بست جمهوری اسلامی؛ نفوذ اطلاعاتی موساد و معامله‌گری چین.\u003cbr/\u003e\u003cbr/\u003eگفت‌وگو با شایان سمیعی، کارشناس امنیت ملی\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D9%85%D9%88%D8%B3%D8%A7%D8%AF\"\u003e#موساد\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
-      "date": "2026-12-28T18:29:15Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2790,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "DEJ",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/O67dVJRK_ojA6pvOSyOA199J9wsBrmnElc4fbwwTm97ltLplPPqLO9KCFovg34CtUe5GyQfKbxPKY98t0ThkOo9JqElRwB9hVCyUnx5nXGPz1Il5K_2iZqW1cX7RvrW-U1xXIC-CjU6uHuVZ94SpFrBsCk7SwJTA-S0v2FPq7Z_R2x1T6mZzqbVzo-ycBePOafAFZY0HwlEy6TnVmSaqJwiilht5YZJyCkWo_CE_STQ5N7A26usbBjsP7NTuPrCes6iX7L4alLOkZ4szWnLZFhdF9X1hXEzNrBU128610WXi4G2mkPybgqp_H7YS1UEWjjMxdu-aqXcYkyC341Z1ug",
-          "width": 640
-        }
-      ]
-    },
-    {
-      "id": 10223,
-      "message": "\u003ctg-emoji emoji-id=\"5949286409478082944\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AD95.png\u0026#39;)\"\u003e\u003cb\u003e⭕️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9598.png\u0026#39;)\"\u003e\u003cb\u003e🕘\u003c/b\u003e\u003c/i\u003e خبر ۲۱\u003cbr/\u003e\u003cbr/\u003eدوشنبه ۷ دی‌‌ماه ۱۴۰۵\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D8%AE%D8%A8%D8%B1%DB%B2%DB%B1\"\u003e#خبر۲۱\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
-      "date": "2026-12-28T18:42:53Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2380,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "DEJ",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/HITua_fJUKDE1RKhvRB0IjmCS69pKcOi_RQYW8P1UnAvk7AiIvqFV3WlkVXe9PnQmMMRmzaJO_WVuA38DttfjaKvGTC333l9FYKeW_JAzqCgpS5nKITI8-p3izypRxIRpSdVr8GsEuSvSSNu0-4MvBr57ee1jtB6UzUbeFGpJ0Mk9aywj69JEO-iybT4GVy_H3rz8MOkJ4crq7rU-rZUJ8FmLWcRO5_hgypD5DBXVwdKZcrUU75lflQ9NAhQyFjI_lUFLi0HhDMpfHiXDfA_GNg0vRHxJUQmzYFzMKTMTBvooXS13yauj28Wap1yM5JlQwm_fpUOSDjKoE_41FZkFg",
-          "width": 1280
-        }
-      ]
-    },
-    {
-      "id": 10224,
-      "message": "\u003ctg-emoji emoji-id=\"5186162212372218744\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9191.png\u0026#39;)\"\u003e\u003cb\u003e👑\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8EA5.png\u0026#39;)\"\u003e\u003cb\u003e🎥\u003c/b\u003e\u003c/i\u003e به یاد جاویدنامان یزدان‌شهر.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%DB%8C%D8%B2%D8%AF%D8%A7%D9%86%D8%B4%D9%87%D8%B1\"\u003e#یزدانشهر\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
-      "date": "2026-12-28T18:54:52Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2390,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "DEJ",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/YtJPJ-j8S8dk55AM_u7n4sfVxJQZHiyH4It4XcTROTndhwlE88KCSZ-6FxRd-QKCw-YgbYU0jk2Vbal8DmGwFSpFUhGDzdGByBQdGReO8G_TuoV66ae-LzUCTzqS8p-4EP5ZLrFvnHzrJ7OSaQlfSF0tJ0bslfWSs3jxJD9RTpf9Cn_iEB4utEduVPenb8Rej2WZwg4YS9MFjmcutvPamGjaAW2GDW9U8sSjULwCnS-PRzYDhvnOWnwsqNfZmy4HCWZdlrhVdzYF6_vXfjkDW9tIO1tnCA-Bp3ANLtHrDf4aZgN1IgXOwWL_ya32L-MRYUD9G8XVfPn-jqRBW3DWow",
-          "width": 640
-        }
-      ]
-    },
-    {
-      "id": 10225,
-      "message": "\u003ctg-emoji emoji-id=\"5951842387465605469\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AD95.png\u0026#39;)\"\u003e\u003cb\u003e⭕️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8EA5.png\u0026#39;)\"\u003e\u003cb\u003e🎥\u003c/b\u003e\u003c/i\u003e\u003cb\u003e سرقت راکبان موتورسیکلت از دختر در واوان\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D8%B3%D8%B1%D9%82%D8%AA\"\u003e#سرقت\u003c/a\u003e \u003ca href=\"?q=%23%D9%88%D8%A7%D9%88%D8%A7%D9%86\"\u003e#واوان\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
-      "date": "2026-12-29T07:47:21Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2200,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "DEJ",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/P61vbXbPf06xSJsii2YtooL2bBxnDmFY_JnkJUC-bnGXgMzqRA8F-DaMV_7wUnNjJhQco_ZXHuNAyfMIIfsfGEgj8Sq4fbLb5NfockH_LQN3QkrXO08AXCGoE6R9pbdSZjTBlvP5Cgkdk9HIlpW-ppa30EnIwS3EPao6OgBQLggeJSmTeGStEs-WxxC-nDmH8cQupQHKRkUFgcxROoodP61aplrJVQr4LfXHOjOPp468oYkzg-_bF-8X_xI_0OgotxLXud6vrLNzO9qMis35jU09C0XFUduxvQyQ99aFURPm_huqQrlT4FGshWVBX9GeO5hNPSX5SB0KPawGsTRXjQ",
-          "width": 720
-        }
-      ]
-    },
-    {
-      "id": 10226,
-      "message": "\u003ctg-emoji emoji-id=\"5828025979334823630\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8EA5.png\u0026#39;)\"\u003e\u003cb\u003e🎥\u003c/b\u003e\u003c/i\u003e \u003cb\u003eشیراز؛ به آتش‌کشیدن چادر جانفداهای حکومت\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2\"\u003e#شیراز\u003c/a\u003e \u003ca href=\"?q=%23%D8%AC%D8%A7%D9%86%D9%81%D8%AF%D8%A7\"\u003e#جانفدا\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
-      "date": "2026-12-29T07:52:42Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2410,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "DEJ",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://cdn4.telesco.pe/file/DO_oLAm5aq9R-NnowA55k8Qm-9Dv96pUvGfCyXlA_nIDTmEKAeOh-rMEwPnVGzD166ZXRw7gAFrVS7uHKpMhkbKauk6HEWEpXxZI-_YxyGM2TubEZS7UUUTRDFgp7YEBnrf73RjI82WBOIc2iWd7oIyhjTsC0Y66zBWIprH1qpv1Sd2UNds54gmK_UHhsK32KxvslmJjC9B8JiDKZC9qFpVd_Jfv7GNTjhMHP-TeJ2Wt5DFfT2gRYx80BxIX9NVR-XQv6NSvEwVjeijq7OarInLvVCg0JBojryCkkvVCmWwMNngvZLF1DAZGxzm6ABUoUp22SPCPpYOZVEYq_uN4Qg",
-          "width": 720
-        }
-      ]
-    },
     {
       "id": 10227,
       "message": "\u003ctg-emoji emoji-id=\"5785322240497160767\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F87BAF09F87B8.png\u0026#39;)\"\u003e\u003cb\u003e🇺🇸\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"5836934557550516347\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9AA8.png\u0026#39;)\"\u003e\u003cb\u003e🚨\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e فرماندهی مرکزی ارتش آمریکا (سنتکام) اعلام کرد یک شهپاد جمهوری اسلامی را که مظنون به تلاش برای مین‌گذاری دریایی در تنگه هرمز بود، منهدم کرده است.\u003cbr/\u003eبر اساس اعلام سنتکام، یک فروند هواپیمای نظامی آمریکا پس از به حرکت درآمدن این قایق از منطقه ساحلی مرکزی ایران، آن را هدف قرار داد.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D8%B3%D9%86%D8%AA%DA%A9%D8%A7%D9%85\"\u003e#سنتکام\u003c/a\u003e \u003ca href=\"?q=%23%D8%AA%D9%86%DA%AF%D9%87_%D9%87%D8%B1%D9%85%D8%B2\"\u003e#تنگه_هرمز\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
       "date": "2026-12-29T08:01:22Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 3870,
+      "views": 4010,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -134,7 +20,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn4.telesco.pe/file/Z1Dm761_xI5g0GH1Y3FzC0SlyQj0RWHzhXNlMqq2LUHDAaAy11ITl7wlvxIVJz-WC337BkcWtZ-CxQz3xFDsBwHOt1cTBKvHKXr9vR6GMJKWvl7ZDAnBspcHzXTa-ZX2z69Oj1RGekgKuVsplbZjXzmFZBL9eKhP9SXCS7qcy7j9Vx5rV44QNVXYfBMbUIkwztwgwUaQ61yY8XGKdbn-sbNZo4Ah5hTM9HMlUU7_C549x_8cJHArZ1yYo0qy1XPrG-OXv5ZaetNNOn9_ca8R_Nn2vY4b5s1CSLaQHVpxCvLVTX-opPyubTJggk6TvU9cY2VtWOqhGwehEN9t9zKr9w",
+          "url": "https://cdn4.telesco.pe/file/eS_m0b1sSPatf38783HfMFPp9NPfdZyoySx6nU35l_97b-FIOfEViETkVbUflnEGMyb0FcjzDGFQ9CDvzG1yxRcTYcTzOnrS3Ryx79u8fGlLuOPahyogS_dqmvbdpGkInadZSRoOK5CY9AxaraifVNCZ2OOY4qNl-ttwZwqc0HnrWTLEOGF-s98A8Lu3SsUwEtfGTkU4DO9pE1C9_4eRMW5JcXhS6ZEzObJd94SFo1ktiQ9L9nlyJzCAgTLFrT6jFpM-Od7X2rEORwTvGPRaC1WwHwDrTsvI_xDp44cQUX1uwRqqdpOGsWSceH_xyMj9pGJfloUD8RO6LMarrbkbCg",
           "width": 720
         }
       ]
@@ -145,7 +31,7 @@
       "date": "2026-12-29T08:16:40Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 4270,
+      "views": 4460,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -153,7 +39,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn4.telesco.pe/file/VhO8hazi81dr01wBkUgPJo-Phgr3yUDhUHlEq9Fdf9nOnS-RDazpTkZ5Al3imD32KgCwpawVf356Wb-Ir1UabkdQwY8QGfcvSDXlMs29fzPV67BDy7FI8aFpRAz4x-8JqwuVuS7qqTYJpRdjOSkEZzBydrN9a9PWCzh-zcsCumvDxSBYIlXP1bweJTjREp_6GL8iLLweFcEfWevnWmGOxqyXc0YZImK9heY0CVNVkYyBbl50Osjz9MElDY-MnTLTIgNY2AiN3ReTiJ7q8E-qNJZrSkm8Myc31Srw6cre4L4z1bEPM4wCK6692Stymx13LtRJXRJa_hN4pmFj6sjU2Q",
+          "url": "https://cdn4.telesco.pe/file/N_Qfw307YVlamkiDc2hX2zUGgloqVnvFKFEo-k17vwHLwjpPY-Zw9x5bfiwq73HFYiF9EDEfKumspKuDdbqP_o9VzAuwBZkpW27ZtizSD1Bl4a6taJ8tPes3IT2r2uHfppHSNyTA0GfZvCO4QTbd-RMc14-Qlu2pghLu7e4BqVYxqIvwBkQVxKneFuJlFoXNzEmOYSzp1cDDLIVcw0sV6YoYq5YXElu0A1D84_F71w4esvaH_QBIfaNSq8qLX5IIDRC5C9XUm5OQby6ZgttOz0DQfhht16N_AUUS7hcG98aAgtV7ZZWcOPunYvqEKjFL7XkxhGpEwPGx9BkH097wZw",
           "width": 720
         }
       ]
@@ -164,7 +50,7 @@
       "date": "2026-12-29T08:39:25Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 3930,
+      "views": 4140,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -172,7 +58,7 @@
       "media": [
         {
           "type": "video",
-          "url": "https://cdn4.telesco.pe/file/Fh23IwxDb260xIZyEOpfabGJZJ19s33YO6-MUePJ5mgsHbXymiY-5U_4Qa2R_rfpee01weudvDE0b6I2e8m2mrDn-setfojsOqR-tOwnHcv1TC64b2PM28rSJBjmhvwafqL-LDSa6sKUmTWSKmOX5uJc6GS61NZpH7orWYZwVltIhsUcsVgPQsrHX-bH-iSa31Y7zvY5awrgtFAE9HPdWiUExRvEZJQ1kTJv8CoXfHgwm-FW9AeaKDO7xkC3y3XcxO3jFqXx5qVrCySREJiRNUF7QpI1cjwdma3Q-CzOzn7KG2bdCAESnEwWW1vjmhQR4QtRwJg5qmy4rRQkUiNKmQ",
+          "url": "https://cdn4.telesco.pe/file/OOIEeBRzygyG2vMXD31X0VEmduyk1UXhK1gyPW7kxXm_UxhRweuYOsf_IN3SE9esXDKmjH7HxmKKzw5bTVMkgvssQRLLJQ5NwMhuRuTwrxnBpUAgYFdMnPnFzKb8ama-RxMK_dpgvXiitJcSq9e1s1a7wZInFolxkpaAb4xFbBwmFCCKPhJrhFG2VpLa9kZVpOoIspn_NzahH1DvZBFwin7aTY_tabxo4lTWPzokO83OXzL8VLq69Ne85efQzRR1eXLALbE9RO6exhi8eqMKJY84ngZBS03vQxbjha39sYOJjmIBrm19f5z_1X8LDy7gkJUhuB1WLD3GQbzaOnOGmQ",
           "width": 1280
         }
       ]
@@ -183,7 +69,7 @@
       "date": "2026-12-29T11:10:29Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2170,
+      "views": 2340,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -202,7 +88,7 @@
       "date": "2026-12-29T12:00:46Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2080,
+      "views": 2260,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -221,7 +107,7 @@
       "date": "2026-12-29T12:16:03Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 3830,
+      "views": 4090,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -240,7 +126,7 @@
       "date": "2026-12-29T12:32:31Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2200,
+      "views": 2410,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -259,7 +145,7 @@
       "date": "2026-12-29T13:58:22Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 3950,
+      "views": 4260,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -278,7 +164,7 @@
       "date": "2026-12-29T14:10:23Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2270,
+      "views": 2550,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -296,7 +182,7 @@
       "date": "2026-12-29T15:05:15Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 2350,
+      "views": 2740,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -315,7 +201,7 @@
       "date": "2026-12-29T16:05:53Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1930,
+      "views": 2400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -334,7 +220,7 @@
       "date": "2026-12-29T18:49:00Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1600,
+      "views": 2240,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -353,7 +239,7 @@
       "date": "2026-12-29T19:00:52Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 1770,
+      "views": 2680,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -371,7 +257,7 @@
       "date": "2026-12-29T22:57:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 569,
+      "views": 2110,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -381,6 +267,118 @@
           "type": "video",
           "url": "https://cdn4.telesco.pe/file/k3k0cki_3VGVsel65hAsDWkqTKcdWT2ctEbAxZrzXdzpZcjZU4H_V-PsP_G4rh6pr2qmTriAItD4mbDliw_uHKyi4Rknx13Fslpday5RRLRf9n5EUzAuRumJpitb3-oIp2GLvvOavMnuFfrmu1Pthev4GHanGPDKH2uqOLJs6eF180C1JyXdK8otvmblSCKCevbFt2UiIrnWDh15yR0nnTllDEyZJ9DrE9Y21Ti1sqFzavIRAFq5yVNcgLWzLmo82EqJnafbru75QuuwqT8WHgEtDLQEr7X-YnbQ36HvONIYSiTvZWKDdMuPkAP19uoBkpPkhJKMckSHvWB9O43zoQ",
           "width": 852
+        }
+      ]
+    },
+    {
+      "id": 10241,
+      "message": "\u003ctg-emoji emoji-id=\"5828025979334823630\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"5949286409478082944\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/E2AD95.png\u0026#39;)\"\u003e\u003cb\u003e⭕️\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e \u003cb\u003eاسکات بسنت: مسافر پرواز ماهان در تایلند سپاهی‌ها بودند\u003c/b\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1\"\u003e#اخبار\u003c/a\u003e \u003ca href=\"?q=%23%D8%AA%D8%A7%DB%8C%D9%84%D9%86%D8%AF\"\u003e#تایلند\u003c/a\u003e \u003ca href=\"?q=%23%D8%A7%D8%B3%DA%A9%D8%A7%D8%AA_%D8%A8%D8%B3%D9%86%D8%AA\"\u003e#اسکات_بسنت\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
+      "date": "2026-12-30T07:41:50Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 679,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "DEJ",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/Ag-RoOvQE-BFuW8FjDIPMoDg1taZ6_l7YIRNpZ5dG1TQ0vgZR1gsckxYcLMnWMkhrWxF3gIrOtYE-mdUiIv8WkWf_1XA9lxXev9y1e_wmubQSHOKS5lGSZhxcuvTwyzH7PdfRHQ0PE6nqKfwXgbnijl7m13TjDLCCxaeH_d1x3QWVvBTTgVo2KeytBFinXL8A0hVQdSTcvXc94IVmzgtHpbPF0md8Nb8s9aYWaoDlc9CsEwWYHJPqxVv5RQ5ij1_kS60zw41Hs6-7NxGFDI6rebnJ1E4Rw6qgyAReSQ4kc-8x4sb24Be5P20WvB5PevTl8J2CiGedTw5UQy8PgC5jA",
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "id": 10242,
+      "message": "\u003ctg-emoji emoji-id=\"5828025979334823630\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F93A2.png\u0026#39;)\"\u003e\u003cb\u003e📢\u003c/b\u003e\u003c/i\u003e “هر گوشه‌ از خیابان‌ از ترس مردم در سالگرد خیزش ملی‌ گله‌ای مامور ضدشورش و بـ.ـسیج مستقر کرده‌اند. این‌ها از هیچکس به اندازه مردم نمی‌ترسند.\u003cbr/\u003e\u003cbr/\u003eپیام دریافتی\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D8%AF%DB%8C%DB%B1%DB%B4%DB%B0%DB%B4\"\u003e#دی۱۴۰۴\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
+      "date": "2026-12-30T08:12:46Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 351,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "DEJ",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/S-q93lZgC8SIKwgNknPAI4i8K8UdfPytQ6TOJ0kLV-c26vweYbZlLkVriPUce86MHeUWcV5iqnpTDtKNJdwizH9tu35puDWbcI2mgx7Jp2Xl54r1lwdfVXldtH--fZ5afnj1pAGP0ZKFBuyNxlw3AnPdOVNQ4rl9KBAEpSburQWrM5_etVL4scQ3sDZOzmldFSBDQj13nX3emgf_BmFUSP30I4vP-G256DOV7Qp_J2QHWUMC7EEiEEy69fCwKMzdPgNUbt-gDcyRVxPtVJWt126jOZmaP-dcUXekceH5F7afaLX0xC_icHOUZL2ruMe9S1VLtJ8z1ql8NlwA-3u8fg.jpg"
+        }
+      ]
+    },
+    {
+      "id": 10243,
+      "message": "\u003ctg-emoji emoji-id=\"5213419616725903784\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9AA8.png\u0026#39;)\"\u003e\u003cb\u003e🚨\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ctg-emoji emoji-id=\"5938304994145998707\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94B8.png\u0026#39;)\"\u003e\u003cb\u003e🔸\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e پایگاه خبری آکسیوس، به نقل از منابع خود، گزارش داد که دونالد ترامپ رئیس‌جمهور آمریکا، همچنان در حال بررسی ازسرگیری عملیات نظامی گسترده علیه جمهوری اسلامی طی چند هفته آینده است.\u003cbr/\u003e\u003cbr/\u003eجی. دیوید ونس، معاون رئیس‌جمهور آمریکا، سه‌شنبه هشتم دی‌ماه ۱۴۰۵، با نیتزان آلون، مشاور امنیت ملی اسرائیل، دیدار می‌کند تا درباره مسیر پیش‌رو در جنگ ایران و سایر مسائل منطقه‌ای گفت‌وگو کند.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D8%AC%D9%86%DA%AF\"\u003e#جنگ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
+      "date": "2026-12-30T08:18:24Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 309,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "DEJ",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/t4KzEoZQq1ppuIaLtJVvnKIhaM7rYTXZ7xgCaOX9uX6kUgatjnRdV14NuL9Z00nRE-GProVs2asxLJ2eo_cGm4-qEVuutUYBneNjPvO7mPBaAtpDSbsB2Bo3EPPRvvV1K79Mvo9T2s0yeqVWSsQNKTnkp0SUIqno9Z3XXdbAS3WNU9SzJc_Z_UHyxeRL-Xrb9yhNJjbOlkWqSgXwn5i3S5rHDYs_plf9cgUcmyEXmn04iz4TQO-M_N3X6X5yjIePCqY5vE3prahwtJCmZ4JGZb3Ntx57hGCkrPNRbNbwbB3EZZ0HqM-KRPl_owkY4x3mnpNMQbVYJpEGqIgJTQXB9A.jpg"
+        }
+      ]
+    },
+    {
+      "id": 10244,
+      "message": "\u003ctg-emoji emoji-id=\"5828025979334823630\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8EA5.png\u0026#39;)\"\u003e\u003cb\u003e🎥\u003c/b\u003e\u003c/i\u003e شماری از جوانان گارد جاویدان از مشهد، با ارسال ویدیویی از به آتش‌کشیدن پوستر خمینی‌ و خامنه‌ای‌ها در پیامی نوشتند که راه جان‌باختگان انقلاب ملی را ادامه خواهند داد و برای رسیدن به آزادی مایوس نخواهند شد.\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%DA%AF%D8%A7%D8%B1%D8%AF_%D8%AC%D8%A7%D9%88%DB%8C%D8%AF%D8%A7%D9%86\"\u003e#گارد_جاویدان\u003c/a\u003e \u003ca href=\"?q=%23%D9%85%D8%B4%D9%87%D8%AF\"\u003e#مشهد\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
+      "date": "2026-12-30T08:22:13Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 269,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "DEJ",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/r7CMpsOWea-yygineYOkChe7VIpTGjuAHrvHWN0RQvKzH_5LuuL6eDWTN2hRHMt4LSaUJr6sbu6bAmEHEWToRHanLng0ZXXqFvi_Ky0NDD__xWz7ryvgvtbEEIu9Ncf2vNDPHq6sxByvIivYL92LXzPd_e4TBuWCBPnPNLr9NSd7Jr6M83X9BPTWj0ehX07hl_yBBOEkehQPXS3UXHdsfJpqBhnG7bh4bO_YcsIXodsIHJj4PQo8LVn3WpAg8I_DWNTj72_WjuQQ1fJDQ6f_W8tk_zCac91BHJNObia99K95M1nvOL9sIm9V_vhmIL97ze-pPboV9H2gu_jnzdJCXA",
+          "width": 720
+        }
+      ]
+    },
+    {
+      "id": 10245,
+      "message": "\u003ctg-emoji emoji-id=\"5186162212372218744\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9191.png\u0026#39;)\"\u003e\u003cb\u003e👑\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F8EA5.png\u0026#39;)\"\u003e\u003cb\u003e🎥\u003c/b\u003e\u003c/i\u003e یادمان انقلاب شیر و خورشید، تهران؛ دی‌ماه ۱۴۰۴، مقابله مردم با سرکوبگران نیروی انتظامی\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D8%AA%D9%87%D8%B1%D8%A7%D9%86\"\u003e#تهران\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
+      "date": "2026-12-30T08:26:59Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 191,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "DEJ",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/s5wmD0EAYNfdoxOpgjgLUpyNCLE8O1N7CMLmfqpu_4l_xppXo3XfIuOacK8U5dsjuM20F5zilQ2CDa3Ln9_zAyKpKF4Er8tm9iRFjn8xmwzJ5fDElkouMyJtOTHsfFi0Z3__rw5JoD_KBCGOBGUxGJPRbdOOCSF-K2rfzBeTVIpaNj9ZOH82V9b9fFqbPujSi_dXO_kxiAGR3EOwAF-xeNoRaGAb_oLkyf4UNEqBHITZvVfUjsZn__9DZO2R-Sv2_Nhcw5NxEcjw4PbJfiTJrKHyT0ugM5eeBP83p2tf5cEpsWs3YjVQSwAahiJzjpquef08im0b8lHaenzF1bCszA",
+          "width": 720
+        }
+      ]
+    },
+    {
+      "id": 10246,
+      "message": "\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09FA4A1.png\u0026#39;)\"\u003e\u003cb\u003e🤡\u003c/b\u003e\u003c/i\u003e\u003ctg-emoji emoji-id=\"5828025979334823630\"\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F94BA.png\u0026#39;)\"\u003e\u003cb\u003e🔺\u003c/b\u003e\u003c/i\u003e\u003c/tg-emoji\u003e در تجمع شبانه میدان صادقیه تهران، حاضران در حمایت از رژیم کمونیستی کوبا شعار سر دادند.\u003cbr/\u003e\u003cbr/\u003eمداح شیعیه و امت ولایتمدار می‌گویند، \u0026#34;حمله به کوبا ظلم بی‌کرانه ؛ توجیه شکست از ایرانه.\u0026#34;\u003cbr/\u003e\u003cbr/\u003e\u003ca href=\"?q=%23%D8%AA%D9%87%D8%B1%D8%A7%D9%86\"\u003e#تهران\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/DEJradio\" target=\"_blank\"\u003e@DEJradio\u003c/a\u003e",
+      "date": "2026-12-30T08:31:59Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 119,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "DEJ",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://cdn4.telesco.pe/file/pJH5ydUlXFDXqkft37m103FlAOgulC1T8m4Vj2RvG08N8Wv3Q2rQvupmrwitWdmsdIl4pI_PQktCGPjQbFkon6Dzi-qvyi0eS8ETbOO7jFP36yqGziTgLqEMpyojHciqqaZtBRT1MH17BsVMnTgjF_ofXNXwGNtcCoOM5Jxax0A6K2_4xf-MKzOFBOkI4DFWYZJqUEbhmHeeIX_R5roh4G9J2qUe3-D4YRtDgFn80DeIB52qbkK1yw_Bc8rM-T5BROHEFJAP02Rs-wvKUEE5vJldVqcf-3gBebzzjKdhZwmUr86OJLWz-1us8LduQVNcFD_srfw0TUQ7TBX6vSSTOA",
+          "width": 720
         }
       ]
     }
